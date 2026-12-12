@@ -215,7 +215,7 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .team .ph.ph-slot{aspect-ratio:4/5;border-radius:16px}
 .teamgroup{aspect-ratio:16/9;max-height:560px;width:100%}
 .team .small{font-size:16px;color:#374151;margin-top:8px}
-.tr{position:relative;overflow:hidden;margin-top:16px;background:#0B1437;color:#fff;border-radius:24px;padding:44px}
+.tr{position:relative;overflow:hidden;margin-top:56px;background:#0B1437;color:#fff;border-radius:24px;padding:44px}
 .tr-bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .tr-head,.tr-grid,.tr-badges{position:relative}
 .tr h2{color:#fff;font-size:34px;margin-top:12px}
@@ -277,6 +277,10 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .fhero:has(.fhero-inv-img) .fhero-lead{max-width:560px}
 @media (max-width:980px){.fhero:has(.fhero-inv-img)::after{background:rgba(6,11,34,.78)}}
 .fhero:has(.fhero-inv-img)::after{background:linear-gradient(90deg,rgba(6,11,34,.55) 0%,rgba(6,11,34,.35) 45%,rgba(6,11,34,0) 65%)}
+.stat{transition:background .25s,color .25s,transform .25s;cursor:default}
+.stat p{transition:color .25s}
+.stat:hover{background:#1D4ED8;color:#fff;transform:translateY(-4px)}.stat:hover p{color:#fff}
+.stat.accent:hover{background:#1E3A8A}
 @media (max-width:980px){
  .dnav,.hbtn{display:none}.mnav{display:block}nav.crumbs{display:block}
  .phero h1{font-size:40px}.lcards,.flow2,.issue{grid-template-columns:1fr}.steps2{grid-template-columns:1fr}
