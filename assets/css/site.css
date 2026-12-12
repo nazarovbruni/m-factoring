@@ -365,6 +365,9 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .linkcard .tag,.linkcard p,.linkcard .more{transition:color .25s}
 .linkcard:hover{background:#1D4ED8;border-color:#1D4ED8;color:#fff;box-shadow:none;transform:translateY(-4px)}
 .linkcard:hover .tag,.linkcard:hover p,.linkcard:hover .more,.linkcard:hover h3{color:#fff}
+.firstq blockquote{position:relative;margin:14px 0 0;padding-left:46px;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:clamp(20px,3vh,26px);line-height:1.3;letter-spacing:.005em;color:#fff}
+.fq-mark{position:absolute;left:-2px;top:-14px;font-family:Georgia,serif;font-style:normal;font-size:76px;line-height:1;color:#7FA2FF}
+.firstq figcaption{padding-left:46px;font-size:13px;letter-spacing:.01em}
 @media (max-width:980px){
  .dnav,.hbtn{display:none}.mnav{display:block}nav.crumbs{display:block}
  .phero h1{font-size:40px}.lcards,.flow2,.issue{grid-template-columns:1fr}.steps2{grid-template-columns:1fr}
