@@ -288,6 +288,18 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .tr-badge.ok small{color:#BBF7D0}
 .tr-ic{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 6px rgba(29,78,216,.25)}
 .tr-ic.ok{box-shadow:0 0 0 6px rgba(18,183,106,.22)}
+.sectors4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sc{display:flex;flex-direction:column;gap:0;text-decoration:none;color:#0A0A0A;background:#F7F8FA;border:1px solid transparent;transition:background .25s,color .25s,transform .25s}
+.sc h3{font-size:22px;margin-top:14px}.sc p{transition:color .25s}
+.sc-n{font-size:15px;font-weight:700;color:#1D4ED8;transition:color .25s}
+.sc-more{margin-top:auto;padding-top:20px;font-weight:600;color:#1D4ED8;transition:color .25s}
+.sc:hover{background:#1D4ED8;color:#fff;transform:translateY(-4px)}.sc:hover p,.sc:hover .sc-n,.sc:hover .sc-more{color:#fff}
+.sc-any{background:#0B1437;color:#fff}.sc-any p{color:#C7D2FE}.sc-any .sc-n,.sc-any .sc-more{color:#7FA2FF}
+.sc-any:hover{background:#1E3A8A}
+.chips{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.chips li{font-size:14px;padding:5px 10px;border-radius:999px;border:1px solid rgba(199,210,254,.4);color:#E0E7FF}
+@media (max-width:1100px){.sectors4{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.sectors4{grid-template-columns:1fr}}
 @media (max-width:980px){
  .dnav,.hbtn{display:none}.mnav{display:block}nav.crumbs{display:block}
  .phero h1{font-size:40px}.lcards,.flow2,.issue{grid-template-columns:1fr}.steps2{grid-template-columns:1fr}
