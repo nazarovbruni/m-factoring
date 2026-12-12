@@ -253,13 +253,14 @@
 <li><b>Примем решение за 48 часов</b><span>после того как получим полный пакет</span></li>
 </ol>
 </div>
-<form class="apply-form" onsubmit="event.preventDefault();var n=this.name.value.trim();this.querySelector('.ok').textContent='Спасибо'+(n?', '+n:'')+'! Заявка получена — мы позвоним в течение рабочего дня.';this.querySelector('.ok').hidden=false;this.querySelector('button').hidden=true">
+<form class="apply-form" id="lead" action="https://formsubmit.co/maxima-factoring@mail.ru" method="POST">
 <p class="form-h">Пара строк о вас</p>
-<label>Как к вам обращаться<input name="name" required autocomplete="name" placeholder="Например, Анна Сергеевна"></label>
-<label>Компания или ИНН<input name="inn" required autocomplete="organization" placeholder="ООО «Ромашка» или 7700000000"></label>
+<label>Как к вам обращаться<input name="Имя" required autocomplete="name" placeholder="Например, Анна Сергеевна"></label>
+<label>Компания или ИНН<input name="Компания" required autocomplete="organization" placeholder="ООО «Ромашка» или 7700000000"></label>
 <label>Годовой оборот
-<select name="turnover" required><option value="">Выберите вариант</option><option>от 2 до 10 млрд ₽</option><option>от 10 млрд ₽</option><option>меньше 2 млрд ₽</option></select></label>
-<label>Телефон или почта<input name="contact" required autocomplete="tel" placeholder="+7 900 000-00-00"></label>
+<select name="Оборот" required><option value="">Выберите вариант</option><option>от 2 до 10 млрд ₽</option><option>от 10 млрд ₽</option><option>меньше 2 млрд ₽</option></select></label>
+<label>Телефон или почта<input name="Контакт" required autocomplete="tel" placeholder="+7 900 000-00-00"></label>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
 <button class="btn btn-main" type="submit">Жду звонка</button>
 <p class="ok" hidden role="status"></p>
 <p class="small" style="margin:0">Ваши данные не передаём третьим лицам. Нажимая кнопку, вы соглашаетесь с <a href="politika-konfidencialnosti.html">политикой обработки персональных данных</a>.</p>
@@ -306,5 +307,18 @@
 <p class="disc">Информация на сайте не является публичной офертой и индивидуальной инвестиционной рекомендацией. Выпуск и учёт ЦФА осуществляются в информационной системе ООО «Атомайз», включённого в реестр операторов информационных систем Банка России. Доходность по ЦФА в прошлом не гарантирует доходности в будущем; приобретение ЦФА связано с рисками, включая риск неплатежа дебитора. Данные о выпусках указаны на 12.12.2026.</p>
 </div>
 </footer>
+<script>
+document.getElementById('lead').addEventListener('submit',function(e){
+ e.preventDefault();var f=this,b=f.querySelector('button'),ok=f.querySelector('.ok');
+ if(f._honey.value)return;
+ var d=Object.fromEntries(new FormData(f));delete d._honey;
+ d._subject='Заявка с сайта М.Факторинг: '+(d['Компания']||'');d._template='table';d['Страница']=location.href;
+ b.disabled=true;b.textContent='Отправляем…';
+ fetch('https://formsubmit.co/ajax/maxima-factoring@mail.ru',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+ .then(function(r){if(!r.ok)throw 0;return r.json()})
+ .then(function(){var n=(d['Имя']||'').trim();ok.style.color='#05603A';ok.textContent='Спасибо'+(n?', '+n:'')+'! Заявка получена — мы позвоним в течение рабочего дня.';ok.hidden=false;b.hidden=true;f.reset()})
+ .catch(function(){ok.style.color='#B42318';ok.innerHTML='Не получилось отправить. Позвоните нам: <a href="tel:+79636242624">+7 963 624-26-24</a>';ok.hidden=false;b.disabled=false;b.textContent='Жду звонка'});
+});
+</script>
 </body>
 </html>
