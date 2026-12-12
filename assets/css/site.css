@@ -281,6 +281,13 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .stat p{transition:color .25s}
 .stat:hover{background:#1D4ED8;color:#fff;transform:translateY(-4px)}.stat:hover p{color:#fff}
 .stat.accent:hover{background:#1E3A8A}
+.tr-badge{background:linear-gradient(135deg,rgba(29,78,216,.35),rgba(29,78,216,.08));border:1px solid rgba(127,162,255,.45);color:#fff;padding:22px 26px;gap:18px;backdrop-filter:blur(6px)}
+.tr-badge.ok{background:linear-gradient(135deg,rgba(18,183,106,.28),rgba(18,183,106,.06));border-color:rgba(50,213,131,.45)}
+.tr-badge b{display:block;color:#fff;font-size:20px;letter-spacing:-.01em}
+.tr-badge small{display:block;margin-top:4px;font-size:15px;color:#C7D2FE}
+.tr-badge.ok small{color:#BBF7D0}
+.tr-ic{width:52px;height:52px;border-radius:50%;box-shadow:0 0 0 6px rgba(29,78,216,.25)}
+.tr-ic.ok{box-shadow:0 0 0 6px rgba(18,183,106,.22)}
 @media (max-width:980px){
  .dnav,.hbtn{display:none}.mnav{display:block}nav.crumbs{display:block}
  .phero h1{font-size:40px}.lcards,.flow2,.issue{grid-template-columns:1fr}.steps2{grid-template-columns:1fr}
