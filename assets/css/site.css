@@ -325,6 +325,16 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .pc-closed .pc-b1{background:#fff;color:#0B1437}.pc-closed .pc-b1:hover{background:#E0E7FF;color:#0B1437}
 .pc-more{font-weight:600;color:#1D4ED8;text-decoration:none}.pc-closed .pc-more{color:#A5B4FC}.pc-more:hover{text-decoration:underline}
 @media (max-width:900px){.pcards{grid-template-columns:1fr}.pcard{padding:28px 22px}.pcard h3{font-size:28px}.pc-amt{font-size:24px}}
+.cdlg{border:0;border-radius:24px;padding:40px;max-width:560px;width:calc(100% - 32px);color:#0A0A0A;box-shadow:0 30px 80px rgba(6,11,34,.35)}
+.cdlg::backdrop{background:rgba(6,11,34,.55);backdrop-filter:blur(3px)}
+.cdlg[open]{animation:cdlgIn .22s ease-out}@keyframes cdlgIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cdlg h2{font-size:30px;margin-top:6px}.cdlg h3{font-size:19px;margin-top:22px}.cdlg p{margin:8px 0 0;font-size:17px;color:#374151;line-height:1.55}
+.cdlg-ey{font-size:14px!important;font-weight:600;color:#1E3A8A!important;margin:0!important}
+.cdlg-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#F2F4F7;font-size:26px;line-height:1;cursor:pointer;color:#0A0A0A}
+.cdlg-x:hover{background:#E0E7FF}
+.cdlg-btns{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:28px}.cdlg-btns .btn{border:0;cursor:pointer}
+.cdlg-link{font-weight:600;color:#1D4ED8}
+@media (max-width:600px){.cdlg{padding:28px 22px}}
 @media (max-width:980px){
  .dnav,.hbtn{display:none}.mnav{display:block}nav.crumbs{display:block}
  .phero h1{font-size:40px}.lcards,.flow2,.issue{grid-template-columns:1fr}.steps2{grid-template-columns:1fr}
