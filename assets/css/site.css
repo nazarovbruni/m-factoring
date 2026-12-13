@@ -421,6 +421,8 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .fhero-hist-img.vy-img{width:54%}
 .fhero:has(.vy-img) .fhero-lead{max-width:520px}
 @media (max-width:980px){.fhero-hist-img.vy-img{width:100%}}
+.fhero-hist-img.reg-img{width:52%;object-fit:contain;object-position:100% 100%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 12%),linear-gradient(180deg,transparent 28%,#000 44%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,#000 12%),linear-gradient(180deg,transparent 28%,#000 44%);mask-composite:intersect}
+@media (max-width:980px){.fhero-hist-img.reg-img{width:100%;object-fit:cover;object-position:60% 50%;-webkit-mask-image:none;mask-image:none}}
 .cfo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;margin-top:28px;padding:44px;border-radius:28px;background:#EEF2FF}
 .cfo-q{margin:0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:28px;line-height:1.3;color:#0B1437}
 .cfo-l p:not(.cfo-q){margin:18px 0 0;color:#374151;font-size:18px}
