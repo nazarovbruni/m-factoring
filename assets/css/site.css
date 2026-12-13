@@ -393,6 +393,11 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .sc2 b{display:block;margin-top:2px;font-size:18px;color:#fff}
 .sc2 div>span:last-child{display:block;margin-top:4px;font-size:15px;color:#C7D2FE}
 @media (max-width:980px){.inv2{grid-template-columns:1fr;padding:32px 22px;gap:36px}.inv2 h2{font-size:32px}.inv2-zero{font-size:320px}}
+.fhero-photo-img{object-position:75% 55%}
+.fhero:has(.fhero-photo-img)::after{background:linear-gradient(90deg,rgba(6,11,34,.93) 0%,rgba(6,11,34,.86) 32%,rgba(6,11,34,.25) 50%,rgba(6,11,34,0) 62%),linear-gradient(0deg,rgba(6,11,34,.45) 0%,rgba(6,11,34,0) 35%)}
+.fhero:has(.fhero-photo-img) h1{max-width:560px;font-size:clamp(38px,min(4.6vw,7vh),64px)}
+.fhero:has(.fhero-photo-img) .fhero-lead{max-width:470px}
+@media (max-width:980px){.fhero:has(.fhero-photo-img)::after{background:rgba(6,11,34,.75)}}
 @media (max-width:980px){
  .dnav,.hbtn{display:none}.mnav{display:block}nav.crumbs{display:block}
  .phero h1{font-size:40px}.lcards,.flow2,.issue{grid-template-columns:1fr}.steps2{grid-template-columns:1fr}
