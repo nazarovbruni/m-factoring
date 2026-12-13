@@ -418,6 +418,9 @@ footer{margin-top:96px;border-top:1px solid #E5E7EB;padding:44px 0;font-size:16p
 .lgn{flex:none;width:34px;height:34px;border-radius:50%;background:#1D4ED8;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
 .legend-b{margin-top:14px;background:#FFFAEB;border:1px solid #FEDF89}.legend-b b{display:block;font-size:18px}.lgn.b{background:#F79009}
 @media (max-width:760px){.legend{grid-template-columns:1fr}.schwrap{padding:18px}}
+.fhero-hist-img.vy-img{width:54%}
+.fhero:has(.vy-img) .fhero-lead{max-width:520px}
+@media (max-width:980px){.fhero-hist-img.vy-img{width:100%}}
 @media (max-width:980px){
  .dnav,.hbtn{display:none}.mnav{display:block}nav.crumbs{display:block}
  .phero h1{font-size:40px}.lcards,.flow2,.issue{grid-template-columns:1fr}.steps2{grid-template-columns:1fr}
