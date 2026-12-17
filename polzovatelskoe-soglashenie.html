@@ -104,11 +104,24 @@
 <h3>Как отключить</h3><p>Cookie можно отключить в настройках браузера. Часть функций сайта при этом может работать хуже.</p>
 <div class="cdlg-btns"><button type="button" class="btn btn-main cdlg-ok">Понятно</button><a href="politika-cookie.html" class="cdlg-link">Открыть полную версию →</a></div>
 </dialog>
+<dialog id="terms-dlg" class="cdlg" aria-labelledby="tdlg-h">
+<button type="button" class="cdlg-x" aria-label="Закрыть">×</button>
+<p class="cdlg-ey">Редакция от 12.12.2026</p>
+<h2 id="tdlg-h">Пользовательское соглашение</h2>
+<p>Соглашение регулирует использование сайта ООО «Максима». Пользуясь сайтом, вы принимаете его условия.</p>
+<h3>1. Информация на сайте</h3><p>Сведения на сайте носят информационный характер, не являются публичной офертой и индивидуальной инвестиционной рекомендацией.</p>
+<h3>2. Риски</h3><p>Приобретение ЦФА связано с рисками. Доходность в прошлом не гарантирует доходности в будущем. Условия выпусков определяются решениями о выпуске.</p>
+<h3>3. Интеллектуальная собственность</h3><p>Тексты, логотип и изображения принадлежат ООО «Максима» или используются с разрешения правообладателей.</p>
+<h3>4. Ответственность</h3><p>ООО «Максима» не отвечает за решения, принятые пользователем только на основании информации с сайта.</p>
+<h3>5. Контакты</h3><p><a href="mailto:maxima-factoring@mail.ru">maxima-factoring@mail.ru</a>, +7 963 624-26-24.</p>
+<div class="cdlg-btns"><button type="button" class="btn btn-main cdlg-ok">Понятно</button><a href="polzovatelskoe-soglashenie.html" class="cdlg-link">Открыть полную версию →</a></div>
+</dialog>
 <script>
-(function(){var d=document.getElementById('cookie-dlg');if(!d||!d.showModal)return;
-document.querySelectorAll('a[href="politika-cookie.html"]:not(.cdlg-link)').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();d.showModal();});});
+(function(){[['cookie-dlg','politika-cookie.html'],['terms-dlg','polzovatelskoe-soglashenie.html']].forEach(function(p){
+var d=document.getElementById(p[0]);if(!d||!d.showModal)return;
+document.querySelectorAll('a[href="'+p[1]+'"]:not(.cdlg-link)').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();d.showModal();});});
 d.querySelector('.cdlg-x').onclick=d.querySelector('.cdlg-ok').onclick=function(){d.close();};
-d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
+d.addEventListener('click',function(e){if(e.target===d)d.close();});});})();
 </script>
 </body>
 </html>
